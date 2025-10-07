@@ -8,9 +8,9 @@ import { Suspense } from "react"
 import { Inter } from "next/font/google"
 
 export const metadata: Metadata = {
-  title: "v0 App",
-  description: "Created with v0",
-  generator: "v0.app",
+  title: "vrikshaveda",
+  description: "explore AYURVEDA through a living interactive herbal garden",
+  generator: "vrikshaveda.app",
 }
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" })
